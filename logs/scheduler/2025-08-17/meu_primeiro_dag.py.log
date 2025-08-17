@@ -1,0 +1,252 @@
+[2025-08-17T01:38:38.736+0000] {processor.py:161} INFO - Started process (PID=42180) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:38:38.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:38:38.828+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:38:38.827+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:38:39.645+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:38:39.749+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:38:39.749+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:38:39.801+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:38:39.800+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:38:39.876+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 1.204 seconds
+[2025-08-17T01:39:10.215+0000] {processor.py:161} INFO - Started process (PID=42239) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:39:10.217+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:39:10.219+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:39:10.219+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:39:10.353+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:39:10.373+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:39:10.373+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:39:10.388+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:39:10.388+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:39:10.409+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.205 seconds
+[2025-08-17T01:39:40.543+0000] {processor.py:161} INFO - Started process (PID=42299) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:39:40.544+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:39:40.546+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:39:40.546+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:39:40.660+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:39:40.678+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:39:40.678+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:39:40.696+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:39:40.696+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:39:40.715+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.178 seconds
+[2025-08-17T01:40:10.872+0000] {processor.py:161} INFO - Started process (PID=42357) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:40:10.873+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:40:10.875+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:40:10.875+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:40:11.000+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:40:11.019+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:40:11.019+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:40:11.033+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:40:11.033+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:40:11.054+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.189 seconds
+[2025-08-17T01:40:41.265+0000] {processor.py:161} INFO - Started process (PID=42416) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:40:41.267+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:40:41.269+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:40:41.269+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:40:41.396+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:40:41.417+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:40:41.416+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:40:41.431+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:40:41.430+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:40:41.454+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.197 seconds
+[2025-08-17T01:41:11.768+0000] {processor.py:161} INFO - Started process (PID=42475) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:41:11.770+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:41:11.772+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:41:11.772+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:41:11.883+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:41:11.901+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:41:11.901+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:41:11.914+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:41:11.914+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:41:11.932+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.173 seconds
+[2025-08-17T01:41:42.216+0000] {processor.py:161} INFO - Started process (PID=42534) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:41:42.217+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:41:42.219+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:41:42.219+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:41:42.336+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:41:42.355+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:41:42.354+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:41:42.367+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:41:42.367+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:41:42.389+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.179 seconds
+[2025-08-17T01:42:12.823+0000] {processor.py:161} INFO - Started process (PID=42593) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:42:12.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:42:12.826+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:42:12.826+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:42:12.941+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:42:12.959+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:42:12.959+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:42:12.972+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:42:12.972+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:42:12.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.175 seconds
+[2025-08-17T01:42:43.230+0000] {processor.py:161} INFO - Started process (PID=42652) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:42:43.231+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:42:43.233+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:42:43.233+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:42:43.358+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:42:43.377+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:42:43.377+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:42:43.390+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:42:43.390+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:42:43.410+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.189 seconds
+[2025-08-17T01:43:13.621+0000] {processor.py:161} INFO - Started process (PID=42711) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:43:13.622+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:43:13.624+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:43:13.624+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:43:13.741+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:43:13.760+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:43:13.759+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:43:13.772+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:43:13.772+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:43:13.792+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.178 seconds
+[2025-08-17T01:43:44.037+0000] {processor.py:161} INFO - Started process (PID=42770) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:43:44.038+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:43:44.041+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:43:44.040+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:43:44.159+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:43:44.181+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:43:44.181+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:43:44.194+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:43:44.193+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:43:44.213+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.184 seconds
+[2025-08-17T01:44:14.411+0000] {processor.py:161} INFO - Started process (PID=42829) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:44:14.412+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:44:14.415+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:44:14.415+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:44:14.548+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:44:14.569+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:44:14.569+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:44:14.584+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:44:14.583+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:44:14.605+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.202 seconds
+[2025-08-17T01:44:44.708+0000] {processor.py:161} INFO - Started process (PID=42889) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:44:44.709+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:44:44.712+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:44:44.711+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:44:44.824+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:44:44.842+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:44:44.842+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:44:44.856+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:44:44.856+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:44:44.879+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.176 seconds
+[2025-08-17T01:45:15.086+0000] {processor.py:161} INFO - Started process (PID=42947) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:45:15.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:45:15.089+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:45:15.089+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:45:15.207+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:45:15.233+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:45:15.233+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:45:15.253+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:45:15.252+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:45:15.280+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.200 seconds
+[2025-08-17T01:45:45.524+0000] {processor.py:161} INFO - Started process (PID=43006) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:45:45.525+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:45:45.527+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:45:45.527+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:45:45.668+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:45:45.687+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:45:45.686+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:45:45.699+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:45:45.699+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:45:45.718+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.201 seconds
+[2025-08-17T01:46:15.770+0000] {processor.py:161} INFO - Started process (PID=43065) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:46:15.771+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:46:15.773+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:46:15.772+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:46:15.885+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:46:15.904+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:46:15.904+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:46:15.918+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:46:15.918+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:46:15.938+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.175 seconds
+[2025-08-17T01:46:46.263+0000] {processor.py:161} INFO - Started process (PID=43124) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:46:46.265+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:46:46.267+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:46:46.267+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:46:46.379+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:46:46.397+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:46:46.397+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:46:46.410+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:46:46.410+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:46:46.431+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.175 seconds
+[2025-08-17T01:47:16.545+0000] {processor.py:161} INFO - Started process (PID=43183) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:47:16.546+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:47:16.548+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:47:16.548+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:47:16.661+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:47:16.679+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:47:16.679+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:47:16.692+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:47:16.692+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:47:16.712+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.174 seconds
+[2025-08-17T01:47:46.798+0000] {processor.py:161} INFO - Started process (PID=43242) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:47:46.799+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:47:46.801+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:47:46.800+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:47:46.912+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:47:46.932+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:47:46.932+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:47:46.947+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:47:46.947+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:47:46.967+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.176 seconds
+[2025-08-17T01:48:17.139+0000] {processor.py:161} INFO - Started process (PID=43301) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:48:17.140+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:48:17.142+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:48:17.142+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:48:17.273+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:48:17.291+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:48:17.291+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:48:17.305+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:48:17.305+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:48:17.324+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.192 seconds
+[2025-08-17T01:48:47.683+0000] {processor.py:161} INFO - Started process (PID=43360) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:48:47.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:48:47.689+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:48:47.689+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:48:47.873+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:48:47.900+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:48:47.899+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:48:47.921+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:48:47.920+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:48:47.952+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.279 seconds
+[2025-08-17T01:49:18.104+0000] {processor.py:161} INFO - Started process (PID=43419) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:49:18.106+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:49:18.108+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:49:18.107+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:49:18.246+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:49:18.268+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:49:18.268+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:49:18.284+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:49:18.284+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:49:18.307+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.213 seconds
+[2025-08-17T01:49:48.487+0000] {processor.py:161} INFO - Started process (PID=43479) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:49:48.488+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:49:48.492+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:49:48.492+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:49:48.637+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:49:48.658+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:49:48.657+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:49:48.675+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:49:48.675+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:49:48.701+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.220 seconds
+[2025-08-17T01:50:18.750+0000] {processor.py:161} INFO - Started process (PID=43538) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:50:18.751+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:50:18.753+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:50:18.753+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:50:18.885+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:50:18.906+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:50:18.905+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:50:18.924+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:50:18.924+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:50:18.951+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.208 seconds
+[2025-08-17T01:50:49.100+0000] {processor.py:161} INFO - Started process (PID=43598) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:50:49.101+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:50:49.103+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:50:49.103+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:50:49.245+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:50:49.268+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:50:49.268+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:50:49.284+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:50:49.283+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:50:49.311+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.222 seconds
+[2025-08-17T01:51:20.243+0000] {processor.py:161} INFO - Started process (PID=43657) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:51:20.244+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:51:20.247+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:51:20.246+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:51:20.370+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:51:20.391+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:51:20.390+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:51:20.406+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:51:20.406+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:51:20.429+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.194 seconds
+[2025-08-17T01:51:51.135+0000] {processor.py:161} INFO - Started process (PID=43716) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:51:51.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:51:51.139+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:51:51.138+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:51:51.272+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:51:51.296+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:51:51.296+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:51:51.320+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:51:51.319+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:51:51.361+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.233 seconds
+[2025-08-17T01:52:21.760+0000] {processor.py:161} INFO - Started process (PID=43775) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:52:21.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:52:21.763+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:52:21.762+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:52:21.880+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:52:21.902+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:52:21.901+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:52:21.916+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:52:21.916+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:52:21.941+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.188 seconds
+[2025-08-17T01:52:52.058+0000] {processor.py:161} INFO - Started process (PID=43834) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:52:52.059+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:52:52.061+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:52:52.061+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:52:52.184+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:52:52.205+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:52:52.204+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:52:52.219+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:52:52.219+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:52:52.240+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.188 seconds
+[2025-08-17T01:53:22.374+0000] {processor.py:161} INFO - Started process (PID=43893) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:53:22.375+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:53:22.377+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:53:22.376+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:53:22.486+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:53:22.506+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:53:22.506+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:53:22.519+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:53:22.519+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:53:22.542+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.175 seconds
+[2025-08-17T01:53:52.766+0000] {processor.py:161} INFO - Started process (PID=43952) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:53:52.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:53:52.769+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:53:52.769+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:53:52.882+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:53:52.902+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:53:52.902+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:53:52.915+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:53:52.915+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:53:52.938+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.178 seconds
+[2025-08-17T01:54:23.004+0000] {processor.py:161} INFO - Started process (PID=44012) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:54:23.005+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:54:23.008+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:54:23.007+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:54:23.122+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:54:23.140+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:54:23.140+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:54:23.154+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:54:23.154+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:54:23.176+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.178 seconds
+[2025-08-17T01:54:53.458+0000] {processor.py:161} INFO - Started process (PID=44070) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:54:53.459+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:54:53.461+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:54:53.461+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:54:53.578+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:54:53.598+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:54:53.597+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:54:53.611+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:54:53.611+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:54:53.632+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.183 seconds
+[2025-08-17T01:55:23.710+0000] {processor.py:161} INFO - Started process (PID=44130) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:55:23.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:55:23.713+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:55:23.713+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:55:23.833+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:55:23.856+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:55:23.856+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:55:23.869+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:55:23.869+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:55:23.892+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.191 seconds
+[2025-08-17T01:55:53.976+0000] {processor.py:161} INFO - Started process (PID=44190) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:55:53.977+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:55:53.978+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:55:53.978+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:55:54.089+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:55:54.110+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:55:54.109+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:55:54.123+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:55:54.122+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:55:54.145+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.176 seconds
+[2025-08-17T01:56:24.267+0000] {processor.py:161} INFO - Started process (PID=44249) to work on /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:56:24.268+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/meu_primeiro_dag.py for tasks to queue
+[2025-08-17T01:56:24.270+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:56:24.269+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:56:24.380+0000] {processor.py:840} INFO - DAG(s) 'web_scraping_quotes' retrieved from /opt/airflow/dags/meu_primeiro_dag.py
+[2025-08-17T01:56:24.399+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:56:24.399+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-17T01:56:24.411+0000] {logging_mixin.py:188} INFO - [2025-08-17T01:56:24.411+0000] {dag.py:3954} INFO - Setting next_dagrun for web_scraping_quotes to None, run_after=None
+[2025-08-17T01:56:24.431+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/meu_primeiro_dag.py took 0.170 seconds

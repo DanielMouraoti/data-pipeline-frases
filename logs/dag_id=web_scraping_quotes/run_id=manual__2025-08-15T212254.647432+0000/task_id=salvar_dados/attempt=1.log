@@ -1,0 +1,70 @@
+[2025-08-15T21:22:58.569+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-08-15T21:22:58.583+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: web_scraping_quotes.salvar_dados manual__2025-08-15T21:22:54.647432+00:00 [queued]>
+[2025-08-15T21:22:58.591+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: web_scraping_quotes.salvar_dados manual__2025-08-15T21:22:54.647432+00:00 [queued]>
+[2025-08-15T21:22:58.592+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 1
+[2025-08-15T21:22:58.604+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): salvar_dados> on 2025-08-15 21:22:54.647432+00:00
+[2025-08-15T21:22:58.612+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=260) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-08-15T21:22:58.614+0000] {standard_task_runner.py:72} INFO - Started process 262 to run task
+[2025-08-15T21:22:58.613+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'web_scraping_quotes', 'salvar_dados', 'manual__2025-08-15T21:22:54.647432+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/meu_primeiro_dag.py', '--cfg-path', '/tmp/tmpflgp66nx']
+[2025-08-15T21:22:58.614+0000] {standard_task_runner.py:105} INFO - Job 10: Subtask salvar_dados
+[2025-08-15T21:22:58.699+0000] {task_command.py:467} INFO - Running <TaskInstance: web_scraping_quotes.salvar_dados manual__2025-08-15T21:22:54.647432+00:00 [running]> on host 66826ff0e27f
+[2025-08-15T21:22:58.827+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='web_scraping_quotes' AIRFLOW_CTX_TASK_ID='salvar_dados' AIRFLOW_CTX_EXECUTION_DATE='2025-08-15T21:22:54.647432+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-15T21:22:54.647432+00:00'
+[2025-08-15T21:22:58.828+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-08-15T21:22:58.829+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-08-15T21:22:58.829+0000] {logging_mixin.py:190} INFO - Current task name:salvar_dados state:running start_date:2025-08-15 21:22:58.584213+00:00
+[2025-08-15T21:22:58.830+0000] {logging_mixin.py:190} INFO - Dag name:web_scraping_quotes and current dag run status:running
+[2025-08-15T21:22:58.830+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-08-15T21:22:58.847+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.852+0000] {sql.py:509} INFO - Running statement: 
+    CREATE TABLE IF NOT EXISTS frases (
+        id SERIAL PRIMARY KEY,
+        frase TEXT,
+        autor VARCHAR(255),
+        tags TEXT,
+        data_coleta TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    );
+    , parameters: None
+[2025-08-15T21:22:58.853+0000] {logging_mixin.py:190} INFO - Tabela 'frases' verificada/criada.
+[2025-08-15T21:22:58.859+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.863+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”', 'Albert Einstein', 'change, deep-thoughts, thinking, world')
+[2025-08-15T21:22:58.865+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.871+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.876+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“It is our choices, Harry, that show what we truly are, far more than our abilities.”', 'J.K. Rowling', 'abilities, choices')
+[2025-08-15T21:22:58.878+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.884+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.888+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.”', 'Albert Einstein', 'inspirational, life, live, miracle, miracles')
+[2025-08-15T21:22:58.890+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.897+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.900+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.”', 'Jane Austen', 'aliteracy, books, classic, humor')
+[2025-08-15T21:22:58.902+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.909+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.914+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ("“Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.”", 'Marilyn Monroe', 'be-yourself, inspirational')
+[2025-08-15T21:22:58.915+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.926+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.932+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“Try not to become a man of success. Rather become a man of value.”', 'Albert Einstein', 'adulthood, success, value')
+[2025-08-15T21:22:58.933+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.942+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.946+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“It is better to be hated for what you are than to be loved for what you are not.”', 'André Gide', 'life, love')
+[2025-08-15T21:22:58.947+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.954+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.959+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ("“I have not failed. I've just found 10,000 ways that won't work.”", 'Thomas A. Edison', 'edison, failure, inspirational, paraphrased')
+[2025-08-15T21:22:58.961+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.968+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.973+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ("“A woman is like a tea bag; you never know how strong it is until it's in hot water.”", 'Eleanor Roosevelt', 'misattributed-eleanor-roosevelt')
+[2025-08-15T21:22:58.975+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.983+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-08-15T21:22:58.987+0000] {sql.py:509} INFO - Running statement: INSERT INTO frases (frase, autor, tags) VALUES (%s, %s, %s);, parameters: ('“A day without sunshine is like, you know, night.”', 'Steve Martin', 'humor, obvious, simile')
+[2025-08-15T21:22:58.989+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-08-15T21:22:58.991+0000] {logging_mixin.py:190} INFO - 10 registros inseridos no banco de dados.
+[2025-08-15T21:22:58.993+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-08-15T21:22:59.001+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-08-15T21:22:59.002+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=web_scraping_quotes, task_id=salvar_dados, run_id=manual__2025-08-15T21:22:54.647432+00:00, execution_date=20250815T212254, start_date=20250815T212258, end_date=20250815T212259
+[2025-08-15T21:22:59.011+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-08-15T21:22:59.013+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-08-15T21:22:59.013+0000] {logging_mixin.py:190} INFO - Dag name:web_scraping_quotes queued_at:2025-08-15 21:22:54.654995+00:00
+[2025-08-15T21:22:59.014+0000] {logging_mixin.py:190} INFO - Task hostname:66826ff0e27f operator:PythonOperator
+[2025-08-15T21:22:59.031+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-08-15T21:22:59.046+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-15T21:22:59.048+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
